@@ -92,4 +92,442 @@ nav button:hover {
 main {
   max-width: 1100px;
   margin: auto;
-  padding: 
+  padding: 30px 18px;
+  min-height: 60vh;
+}
+
+/* APRESENTAÇÃO */
+
+.intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.intro h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: var(--vinho);
+}
+
+.intro p {
+  color: var(--cinza);
+  font-size: 16px;
+}
+
+/* PESQUISA */
+
+.busca {
+  max-width: 650px;
+  margin: 20px auto 35px;
+}
+
+.busca input {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border: 2px solid #e2d5c8;
+  border-radius: 12px;
+  background: white;
+}
+
+.busca input:focus {
+  outline: none;
+  border-color: var(--dourado);
+}
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+/* CARTÕES DE LIVROS E AUTORES */
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  border-top: 5px solid var(--dourado);
+
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  color: var(--vinho);
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 15px 0;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.card button {
+  margin-top: 12px;
+}
+
+/* ETIQUETAS */
+
+.tag {
+  display: inline-block;
+  background: #f3e5c9;
+  color: #815d28;
+
+  padding: 6px 12px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* BOTÕES */
+
+button {
+  background: var(--vinho);
+  color: white;
+  border: none;
+  border-radius: 8px;
+
+  padding: 12px 18px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--vinho-claro);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--dourado);
+  outline-offset: 3px;
+}
+
+.secundario {
+  background: var(--cinza);
+}
+
+.secundario:hover {
+  background: #5d4c41;
+}
+
+.perigo {
+  background: #a33535;
+}
+
+.perigo:hover {
+  background: #7d2525;
+}
+
+/* PAINÉIS */
+
+.painel {
+  background: white;
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 35px;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.painel h2 {
+  font-family: Georgia, serif;
+  color: var(--vinho);
+  font-size: 30px;
+}
+
+.painel > p {
+  color: var(--cinza);
+  margin-bottom: 25px;
+}
+
+/* SEÇÕES DAS FICHAS */
+
+.secao {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--borda);
+}
+
+.secao h3 {
+  color: var(--vinho);
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.secao p {
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+.secao ol,
+.secao ul {
+  padding-left: 25px;
+}
+
+.secao li {
+  margin-bottom: 10px;
+}
+
+/* FORMULÁRIOS */
+
+form {
+  margin-top: 25px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  color: var(--vinho);
+  margin-top: 18px;
+}
+
+input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+
+  padding: 13px;
+
+  border: 1px solid #d7c9c1;
+  border-radius: 8px;
+
+  margin-top: 8px;
+  margin-bottom: 15px;
+
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+
+  background: white;
+  color: var(--texto);
+}
+
+textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--dourado);
+
+  box-shadow:
+    0 0 0 3px rgba(196, 154, 80, 0.15);
+}
+
+/* SELETOR DE AUTORES */
+
+#autorId {
+  background-color: #fffaf2;
+  border: 2px solid var(--dourado);
+  cursor: pointer;
+}
+
+#cadastro form > p {
+  font-size: 13px;
+  color: var(--cinza);
+  margin-top: -5px;
+  margin-bottom: 20px;
+}
+
+/* BIBLIOTECA DE AUTORES */
+
+#autores .intro h2 {
+  color: var(--vinho);
+}
+
+#listaAutores .card {
+  border-top: 5px solid var(--vinho);
+}
+
+#listaAutores .card h3 {
+  font-size: 24px;
+}
+
+#listaAutores .card .tag {
+  background: #f1e5e9;
+  color: var(--vinho);
+}
+
+/* CADASTRO DE AUTORES */
+
+#cadastroAutor .painel {
+  border-top: 5px solid var(--dourado);
+}
+
+#cadastroAutor textarea {
+  min-height: 120px;
+}
+
+#cadastroAutor input[type="date"] {
+  max-width: 350px;
+}
+
+/* DETALHES DO AUTOR */
+
+#detalhesAutor .painel {
+  border-top: 5px solid var(--vinho);
+}
+
+#conteudoAutor h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: var(--vinho);
+}
+
+#conteudoAutor .secao ul {
+  background: #fcf8f2;
+  border-radius: 10px;
+  padding: 20px 20px 20px 40px;
+}
+
+/* AÇÕES */
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* ELEMENTOS OCULTOS */
+
+.oculto {
+  display: none !important;
+}
+
+/* RODAPÉ */
+
+footer {
+  background: var(--vinho-escuro);
+  color: white;
+  text-align: center;
+
+  padding: 30px 20px;
+  margin-top: 60px;
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 30px 15px;
+  }
+
+  header h1 {
+    font-size: 29px;
+  }
+
+  .intro h2 {
+    font-size: 25px;
+  }
+
+  main {
+    padding: 20px 12px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .painel {
+    padding: 22px;
+  }
+
+  .painel h2 {
+    font-size: 25px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav button {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .acoes {
+    flex-direction: column;
+  }
+
+  .acoes button {
+    width: 100%;
+  }
+
+  #cadastroAutor input[type="date"] {
+    max-width: 100%;
+  }
+}
+
+/* IMPRESSÃO DAS FICHAS */
+
+@media print {
+
+  header,
+  nav,
+  footer,
+  .acoes,
+  .busca {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  main {
+    padding: 0;
+    min-height: auto;
+  }
+
+  .painel {
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .secao {
+    break-inside: avoid;
+  }
+
+  .oculto {
+    display: none !important;
+  }
+}
