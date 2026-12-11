@@ -692,3 +692,65 @@ header {
         width: 100%;
     }
 }
+/* ==================================
+   CONTROLE VISUAL DE ACESSO
+================================== */
+
+/* Esconder menu antes do login */
+
+body:not(.autenticado) nav {
+    display: none !important;
+}
+
+/* Esconder áreas internas antes do login */
+
+body:not(.autenticado)
+main > section:not(#login) {
+    display: none !important;
+}
+
+/* Restringir controles administrativos */
+
+body:not(.pode-editar) .somente-admin {
+    display: none !important;
+}
+
+/* Esconder botões de edição */
+
+body:not(.pode-editar)
+button[onclick="editarLivro()"],
+
+body:not(.pode-editar)
+button[onclick="editarAutor()"],
+
+body:not(.pode-editar)
+#areaExcluir,
+
+body:not(.pode-editar)
+#areaExcluirAutor {
+    display: none !important;
+}
+
+/* Restringir formulários administrativos */
+
+body:not(.pode-editar) #cadastro,
+
+body:not(.pode-editar) #cadastroAutor {
+    display: none !important;
+}
+
+/* Mensagens de login */
+
+#mensagemLogin {
+    text-align: center;
+    color: #a33535;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Botão durante autenticação */
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
