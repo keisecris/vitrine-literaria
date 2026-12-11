@@ -531,41 +531,72 @@ footer p {
     display: none !important;
   }
 }
-/* LOGO DA LIVRARIA */
+/* ==================================
+   CABEÇALHO COM LOGO ACERVO
+================================== */
+
+header {
+    padding: 22px 20px;
+}
 
 .cabecalho-logo {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: row;
     gap: 18px;
-    flex-wrap: wrap;
 }
 
 .logo-livraria {
-    width: 85px;
-    height: 85px;
+    width: 65px;
+    height: 65px;
     object-fit: contain;
+    flex-shrink: 0;
 }
 
-.cabecalho-logo h1 {
+.cabecalho-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.cabecalho-texto h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
     margin: 0;
+    line-height: 1.2;
 }
 
-/* ADAPTAÇÃO PARA CELULARES */
+.cabecalho-texto p {
+    font-size: 14px;
+    margin: 6px 0 0;
+    color: #f1dfb9;
+}
+
+/* VERSÃO PARA CELULAR */
 
 @media (max-width: 768px) {
 
     .cabecalho-logo {
-        flex-direction: column;
-        gap: 10px;
+        flex-direction: row;
+        gap: 12px;
     }
 
     .logo-livraria {
-        width: 75px;
-        height: 75px;
+        width: 48px;
+        height: 48px;
     }
 
-    .cabecalho-logo h1 {
-        font-size: 28px;
+    .cabecalho-texto h1 {
+        font-size: 24px;
+    }
+
+    .cabecalho-texto p {
+        font-size: 12px;
+    }
+
+    header {
+        padding: 20px 12px;
     }
 }
