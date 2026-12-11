@@ -90,7 +90,9 @@ async function liberarAcesso(usuario) {
     .textContent = perfil.nome || usuario.email;
 
   document.getElementById("perfilUsuario")
-    .textContent = perfil.tipo;
+    .textContent =
+    perfil.tipo.charAt(0).toUpperCase() +
+    perfil.tipo.slice(1);
 
   secaoLogin.classList.add("oculto");
   areaUsuario.classList.remove("oculto");
