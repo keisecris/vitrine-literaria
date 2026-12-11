@@ -28,25 +28,145 @@
     </div>
 </header>
 
-<nav>
-  <button type="button" onclick="mostrarCatalogo()">
+<nav id="menuPrincipal">
+
+  <button
+    type="button"
+    onclick="mostrarCatalogo()"
+  >
     📖 Catálogo
   </button>
 
-  <button type="button" onclick="novoLivro()">
-    ➕ Cadastrar livro
-  </button>
-
-  <button type="button" onclick="mostrarAutores()">
+  <button
+    type="button"
+    onclick="mostrarAutores()"
+  >
     👤 Biblioteca de Autores
   </button>
 
-  <button type="button" onclick="novoAutor()">
+  <button
+    type="button"
+    class="somente-admin"
+    onclick="novoLivro()"
+  >
+    ➕ Cadastrar livro
+  </button>
+
+  <button
+    type="button"
+    class="somente-admin"
+    onclick="novoAutor()"
+  >
     ✍️ Cadastrar autor
   </button>
+
 </nav>
 
 <main>
+
+    <!-- ÁREA DE LOGIN -->
+
+  <section id="login" class="oculto">
+
+    <div class="painel painel-login">
+
+      <div class="intro">
+
+        <h2>🔐 Acesso ao Vitrine Literária</h2>
+
+        <p>
+          Bem-vindo à plataforma de conhecimento
+          literário da Livraria ACERVO.
+        </p>
+
+        <p>
+          Entre com suas credenciais para acessar
+          o catálogo e as fichas literárias.
+        </p>
+
+      </div>
+
+      <form id="formLogin">
+
+        <label for="emailLogin">
+          E-mail
+        </label>
+
+        <input
+          type="email"
+          id="emailLogin"
+          name="email"
+          placeholder="Digite seu e-mail"
+          autocomplete="username"
+          required
+        >
+
+        <label for="senhaLogin">
+          Senha
+        </label>
+
+        <input
+          type="password"
+          id="senhaLogin"
+          name="senha"
+          placeholder="Digite sua senha"
+          autocomplete="current-password"
+          required
+        >
+
+        <div class="acoes">
+
+          <button type="submit">
+            🔓 Entrar
+          </button>
+
+        </div>
+
+        <p
+          id="mensagemLogin"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+      </form>
+
+      <p class="aviso-login">
+        O acesso será disponibilizado aos
+        colaboradores autorizados da Livraria ACERVO.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- INFORMAÇÕES DO USUÁRIO -->
+
+  <section id="areaUsuario" class="oculto">
+
+    <div class="barra-usuario">
+
+      <div>
+        <strong id="nomeUsuario">
+          Usuário
+        </strong>
+
+        <span id="perfilUsuario">
+          Perfil de acesso
+        </span>
+      </div>
+
+      <button
+        type="button"
+        id="botaoSair"
+      >
+        🚪 Sair
+      </button>
+
+    </div>
+
+  </section>
+
 
   <!-- CATÁLOGO DE LIVROS -->
 
